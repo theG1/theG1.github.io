@@ -20,13 +20,25 @@ async function getRawSortedPosts() {
 export async function getSortedPosts() {
 	const sorted = await getRawSortedPosts();
 
-	for (let i = 1; i < sorted.length; i++) {
-		sorted[i].data.nextSlug = sorted[i - 1].slug;
-		sorted[i].data.nextTitle = sorted[i - 1].data.title;
+	// 이전/다음 글은 같은 카테고리 안에서만 연결한다 (발행일 순서 유지).
+	// 카테고리가 없는 글끼리는 "미분류" 그룹으로 묶는다.
+	const byCategory = new Map<string, typeof sorted>();
+	for (const post of sorted) {
+		const key = (post.data.category || "").trim();
+		const group = byCategory.get(key);
+		if (group) group.push(post);
+		else byCategory.set(key, [post]);
 	}
-	for (let i = 0; i < sorted.length - 1; i++) {
-		sorted[i].data.prevSlug = sorted[i + 1].slug;
-		sorted[i].data.prevTitle = sorted[i + 1].data.title;
+
+	for (const group of byCategory.values()) {
+		for (let i = 0; i < group.length; i++) {
+			const newer = group[i - 1];
+			const older = group[i + 1];
+			group[i].data.nextSlug = newer ? newer.slug : "";
+			group[i].data.nextTitle = newer ? newer.data.title : "";
+			group[i].data.prevSlug = older ? older.slug : "";
+			group[i].data.prevTitle = older ? older.data.title : "";
+		}
 	}
 
 	return sorted;
