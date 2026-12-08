@@ -17,10 +17,16 @@ async function getRawSortedPosts() {
 	return sorted;
 }
 
+// 파일명 앞 번호를 읽는다. 예: "openshift/08-cli" -> 8
+function postNumber(slug: string): number | null {
+	const m = slug.split("/").pop()?.match(/^(\d+)-/);
+	return m ? Number(m[1]) : null;
+}
+
 export async function getSortedPosts() {
 	const sorted = await getRawSortedPosts();
 
-	// 이전/다음 글은 같은 카테고리 안에서만 연결한다 (발행일 순서 유지).
+	// 이전/다음 글은 같은 카테고리 안에서만 연결한다.
 	// 카테고리가 없는 글끼리는 "미분류" 그룹으로 묶는다.
 	const byCategory = new Map<string, typeof sorted>();
 	for (const post of sorted) {
@@ -31,13 +37,22 @@ export async function getSortedPosts() {
 	}
 
 	for (const group of byCategory.values()) {
+		// 카테고리 안의 모든 글 파일명이 번호(01-, 02- ...)로 시작하면 번호 순서를 따른다.
+		// 그렇지 않으면 발행일 순서(이미 최신순 정렬됨)를 그대로 쓴다.
+		const numbers = group.map((post) => postNumber(post.slug));
+		if (numbers.every((n) => n !== null)) {
+			group.sort((a, b) => (postNumber(b.slug) ?? 0) - (postNumber(a.slug) ?? 0));
+		}
+		// group은 뒤쪽 글(번호가 크거나 최신)이 앞에 오도록 정렬돼 있다.
+		// 글 하단 왼쪽(‹) 버튼(nextSlug)은 앞 번호 글, 오른쪽(›) 버튼(prevSlug)은 다음 번호 글로 연결해
+		// 왼쪽에서 오른쪽으로 읽는 순서가 되게 한다.
 		for (let i = 0; i < group.length; i++) {
-			const newer = group[i - 1];
-			const older = group[i + 1];
-			group[i].data.nextSlug = newer ? newer.slug : "";
-			group[i].data.nextTitle = newer ? newer.data.title : "";
-			group[i].data.prevSlug = older ? older.slug : "";
-			group[i].data.prevTitle = older ? older.data.title : "";
+			const later = group[i - 1];
+			const earlier = group[i + 1];
+			group[i].data.nextSlug = earlier ? earlier.slug : "";
+			group[i].data.nextTitle = earlier ? earlier.data.title : "";
+			group[i].data.prevSlug = later ? later.slug : "";
+			group[i].data.prevTitle = later ? later.data.title : "";
 		}
 	}
 
