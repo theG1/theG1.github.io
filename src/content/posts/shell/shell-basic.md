@@ -85,7 +85,7 @@ read -a names
 
 echo "Input Size: ${#names[*]}"
 
-for name in "${names[*]}"
+for name in "${names[@]}"
 do
         echo "name: $name"
         echo
