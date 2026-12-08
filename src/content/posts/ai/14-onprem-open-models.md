@@ -4,7 +4,7 @@ published: 2026-12-08T09:00:00
 description: "Qwen3.8, Gemma 4, gpt-oss, DeepSeek V4, GLM-5.3 등 2026년 12월 기준 주요 오픈 웨이트 모델을 크기·라이선스·VRAM·서빙 스택(vLLM, Ollama, llama.cpp) 관점에서 비교하고 하드웨어별 추천 조합을 정리합니다."
 tags: ["AI", "LLM", "On-Premise", "vLLM", "Ollama"]
 category: "AI 개발"
-draft: true
+draft: false
 ---
 
 > 이 글은 2026년 12월 8일 기준으로 조사한 내용입니다. 오픈 모델 시장은 한 달 단위로 바뀌기 때문에, 실제 도입 전에는 각 모델 카드(Hugging Face)와 라이선스 원문을 반드시 다시 확인해야 합니다.
