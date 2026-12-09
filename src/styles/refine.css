@@ -42,7 +42,30 @@ body {
 	}
 }
 
-/* 글·아카이브 페이지는 배너가 낮으므로 부제는 홈에서만 */
-body:not(.lg\:is-home) #banner-hero .hero-sub {
+/* 배너 제목: 배너가 충분히 높은 데스크톱 홈에서만 표시.
+   글 페이지와 모바일은 배너가 낮아 제목이 내비게이션 바에 닿으므로 숨김 (사이트 이름은 내비게이션 바에 있음) */
+#banner-hero {
 	display: none;
+}
+@media (min-width: 1024px) {
+	.lg\:is-home #banner-hero {
+		display: flex;
+	}
+}
+/* 화면 높이에 맞춰 글자 크기 조절 */
+#banner-hero .hero-title {
+	font-size: clamp(1.75rem, 5.5vh, 3rem);
+	line-height: 1.15;
+}
+#banner-hero .hero-sub {
+	font-size: clamp(0.875rem, 2vh, 1.125rem);
+}
+@media (max-height: 700px) {
+	#banner-hero .hero-sub {
+		display: none;
+	}
+}
+/* 사진 출처 배지도 배너가 낮은 글 페이지에서는 내비게이션 바에 가려지므로 홈에서만 표시 */
+body:not(.lg\:is-home) #banner-credit {
+	display: none !important;
 }
