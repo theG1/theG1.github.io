@@ -3,7 +3,7 @@ title: "docker 빌드, 배포하기"
 published: 2025-10-23T00:07:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 docker (container) 빌드와 배포 경험을 통해 장점을 이해한다.

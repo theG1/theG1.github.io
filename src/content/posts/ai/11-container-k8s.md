@@ -3,7 +3,7 @@ title: "컨테이너와 쿠버네티스"
 published: 2025-10-23T00:08:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 > TL:DR 컨테이너 환경의 한계를 넘는 컨테이너 환경을 만들기 위해 구글이 만들었습니다. 대표 이유

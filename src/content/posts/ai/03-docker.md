@@ -3,7 +3,7 @@ title: "Docker 설치"
 published: 2025-10-23T00:03:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 WSL2 를 설치한 큰 2가지 이유중 한 가지!
