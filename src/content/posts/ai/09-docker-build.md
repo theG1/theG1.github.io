@@ -1,5 +1,5 @@
 ---
-title: "docker 빌드, 배포하기"
+title: "[사내 스터디] docker 빌드, 배포하기"
 published: 2025-10-23T00:07:00
 description: ""
 tags: ["AI", "개발환경"]

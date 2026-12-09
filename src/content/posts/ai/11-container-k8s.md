@@ -1,5 +1,5 @@
 ---
-title: "컨테이너와 쿠버네티스"
+title: "[사내 스터디] 컨테이너와 쿠버네티스"
 published: 2025-10-23T00:08:00
 description: ""
 tags: ["AI", "개발환경"]

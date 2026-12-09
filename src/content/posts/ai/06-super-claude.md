@@ -1,5 +1,5 @@
 ---
-title: "Super Claude (심화, 참고만!)"
+title: "[사내 스터디] Super Claude (심화, 참고만!)"
 published: 2025-10-23T00:04:00
 description: ""
 tags: ["AI", "개발환경"]

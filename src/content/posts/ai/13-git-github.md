@@ -1,5 +1,5 @@
 ---
-title: "개발자 이해 - Git, Github"
+title: "[사내 스터디] 개발자 이해 - Git, Github"
 published: 2025-10-23T00:10:00
 description: ""
 tags: ["AI", "개발환경"]
