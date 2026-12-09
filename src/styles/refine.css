@@ -3,7 +3,6 @@
 /* 한글 단어 단위 줄바꿈 */
 body {
 	word-break: keep-all;
-	overflow-wrap: break-word;
 }
 
 /* 글 페이지: 제목·메타·본문을 46rem(736px) 읽기 폭으로 가운데 정렬 */
@@ -14,6 +13,8 @@ body {
 
 /* 본문 17px / 줄간격 1.75 */
 .prose.custom-md {
+	/* 본문 안의 긴 URL·명령어만 필요할 때 줄바꿈 (전역에 걸면 아카이브 연도 '2026'이 '202/6'으로 쪼개짐) */
+	overflow-wrap: break-word;
 	font-size: 1.0625rem;
 	line-height: 1.75;
 	letter-spacing: -0.003em;
