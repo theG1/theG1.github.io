@@ -1,5 +1,5 @@
 ---
-title: "Docker 설치"
+title: "[사내 스터디] Docker 설치"
 published: 2025-10-23T00:03:00
 description: ""
 tags: ["AI", "개발환경"]

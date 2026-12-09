@@ -1,5 +1,5 @@
 ---
-title: "개발자 이해"
+title: "[사내 스터디] 개발자 이해"
 published: 2025-10-23T00:09:00
 description: ""
 tags: ["AI", "개발환경"]

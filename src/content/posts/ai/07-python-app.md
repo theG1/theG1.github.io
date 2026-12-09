@@ -1,5 +1,5 @@
 ---
-title: "py 앱 만들기"
+title: "[사내 스터디] py 앱 만들기"
 published: 2025-10-23T00:05:00
 description: ""
 tags: ["AI", "개발환경"]

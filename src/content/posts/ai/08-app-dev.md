@@ -1,5 +1,5 @@
 ---
-title: "Claude code를 활용하여 애플리케이션 개발 및 개선하기"
+title: "[사내 스터디] Claude code를 활용하여 애플리케이션 개발 및 개선하기"
 published: 2025-10-23T00:06:00
 description: ""
 tags: ["AI", "개발환경"]
