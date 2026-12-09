@@ -3,7 +3,7 @@ title: "py 앱 만들기"
 published: 2025-10-23T00:05:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 기존에 Do it LLM에서 수행한 내용을 바탕으로 합니다.

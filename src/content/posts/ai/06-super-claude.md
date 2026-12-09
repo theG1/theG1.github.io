@@ -3,7 +3,7 @@ title: "Super Claude (심화, 참고만!)"
 published: 2025-10-23T00:04:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 Claude code의 경쟁 제품은 많습니다. openai 진영의 codex, 구글의 gemini cli가 있습니다.

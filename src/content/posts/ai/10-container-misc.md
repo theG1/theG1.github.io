@@ -3,7 +3,7 @@ title: "컨테이너 기타"
 published: 2025-10-23T00:07:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 ※ 참고 명령어입니다. 교육에 활용하지 않습니다.

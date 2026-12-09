@@ -3,7 +3,7 @@ title: "2026년 말 기준, 온프레미스에서 돌릴 수 있는 오픈 웨�
 published: 2026-12-08T09:00:00
 description: "Qwen3.8, Gemma 4, gpt-oss, DeepSeek V4, GLM-5.3 등 2026년 12월 기준 주요 오픈 웨이트 모델을 크기·라이선스·VRAM·서빙 스택(vLLM, Ollama, llama.cpp) 관점에서 비교하고 하드웨어별 추천 조합을 정리합니다."
 tags: ["AI", "LLM", "On-Premise", "vLLM", "Ollama"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 

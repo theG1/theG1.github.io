@@ -3,7 +3,7 @@ title: "AI 활용 개발 환경 세팅 환경 세팅과 컨테이너 데모 실�
 published: 2025-10-23T00:01:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 해당 개발 환경의 세팅의 목표는 다음과 같습니다.

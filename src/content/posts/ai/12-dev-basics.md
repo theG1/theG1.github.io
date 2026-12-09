@@ -3,7 +3,7 @@ title: "개발자 이해"
 published: 2025-10-23T00:09:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 개발자의 일을 쉽게 설명하면, **컴퓨터에게 일을 시키는 사람**이에요!

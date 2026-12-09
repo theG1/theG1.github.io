@@ -3,7 +3,7 @@ title: "NVM 설치"
 published: 2025-10-23T00:04:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 WSL(Linux) 에 설치

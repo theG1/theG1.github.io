@@ -3,7 +3,7 @@ title: "Claude code를 활용하여 애플리케이션 개발 및 개선하기"
 published: 2025-10-23T00:06:00
 description: ""
 tags: ["AI", "개발환경"]
-category: "AI 개발"
+category: "AI"
 draft: false
 ---
 vs code에서 python 앱을 구동해본 것 까지를 기본으로 두고 진행됩니다.
