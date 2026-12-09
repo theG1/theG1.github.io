@@ -1,0 +1,48 @@
+/* 읽기 중심 다듬기: 본문 폭·글자 크기·줄간격 (프로젝트 디자인 원칙) */
+
+/* 한글 단어 단위 줄바꿈 */
+body {
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}
+
+/* 글 페이지: 제목·메타·본문을 46rem(736px) 읽기 폭으로 가운데 정렬 */
+#post-container > * {
+	max-width: 46rem !important;
+	margin-inline: auto;
+}
+
+/* 본문 17px / 줄간격 1.75 */
+.prose.custom-md {
+	font-size: 1.0625rem;
+	line-height: 1.75;
+	letter-spacing: -0.003em;
+}
+.prose.custom-md :where(h2) {
+	padding-bottom: 0.4em;
+	border-bottom: 1px solid var(--line-divider);
+}
+.prose.custom-md :where(p, li) {
+	color: oklch(0.32 0.01 var(--hue));
+}
+:root.dark .prose.custom-md :where(p, li) {
+	color: oklch(0.86 0.01 var(--hue));
+}
+
+/* 카드: 은은한 테두리와 hover 시 살짝 떠오르는 효과 */
+@media (min-width: 768px) {
+	.post-card {
+		border: 1px solid var(--line-divider);
+		transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+	}
+	.post-card:hover {
+		transform: translateY(-2px);
+		border-color: oklch(0.70 0.14 var(--hue) / 0.35);
+		box-shadow: 0 10px 30px -12px oklch(0.45 0.12 var(--hue) / 0.25);
+	}
+}
+
+/* 글·아카이브 페이지는 배너가 낮으므로 부제는 홈에서만 */
+body:not(.lg\:is-home) #banner-hero .hero-sub {
+	display: none;
+}
