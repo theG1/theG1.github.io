@@ -60,8 +60,8 @@ const mainPanelTop = siteConfig.banner.enable
     <!-- 어떤 사진을 넣어도 흰 제목이 읽히도록 아래쪽을 살짝 어둡게 -->
     <div class="absolute inset-0 z-[5] pointer-events-none bg-gradient-to-b from-[#0b1a3a]/0 via-[#0b1a3a]/20 to-[#0b1a3a]/55"></div>
     <div id="banner-hero" class="absolute inset-x-0 z-10 flex flex-col items-center text-center px-6 pointer-events-none" style={`bottom: calc(${MAIN_PANEL_OVERLAPS_BANNER_HEIGHT}rem + 2.5vh)`}>
-        <div class="text-white font-bold text-3xl md:text-5xl tracking-tight drop-shadow-lg">{siteConfig.title}</div>
-        <div class="hero-sub mt-2 text-white/80 text-sm md:text-lg drop-shadow">{profileConfig.bio}</div>
+        <div class="hero-title text-white font-bold tracking-tight drop-shadow-lg">{siteConfig.title}</div>
+        <div class="hero-sub mt-2 text-white/80 drop-shadow">{profileConfig.bio}</div>
     </div>
 </div>}
 
