@@ -1,5 +1,5 @@
 ---
-title: "4-3. Kubernetes Workload API"
+title: "[사내 교육용] 4-3. Kubernetes Workload API"
 published: 2024-08-11T00:27:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

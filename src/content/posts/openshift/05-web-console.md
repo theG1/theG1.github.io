@@ -1,5 +1,5 @@
 ---
-title: "1-5. OpenShift 웹 콘솔"
+title: "[사내 교육용] 1-5. OpenShift 웹 콘솔"
 published: 2024-08-11T00:04:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

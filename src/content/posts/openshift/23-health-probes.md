@@ -1,5 +1,5 @@
 ---
-title: "6-3. 애플리케이션 상태 프로브"
+title: "[사내 교육용] 6-3. 애플리케이션 상태 프로브"
 published: 2024-08-11T00:43:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

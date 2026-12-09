@@ -1,5 +1,5 @@
 ---
-title: "6장. 안정성을 위한 애플리케이션 구성"
+title: "[사내 교육용] 6장. 안정성을 위한 애플리케이션 구성"
 published: 2024-08-11T00:42:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

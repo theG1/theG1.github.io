@@ -1,5 +1,5 @@
 ---
-title: "5-3. 영구 데이터 볼륨 프로비저닝"
+title: "[사내 교육용] 5-3. 영구 데이터 볼륨 프로비저닝"
 published: 2024-08-11T00:35:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

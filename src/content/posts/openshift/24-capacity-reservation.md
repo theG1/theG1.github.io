@@ -1,5 +1,5 @@
 ---
-title: "6-5. 컴퓨팅 용량 예약"
+title: "[사내 교육용] 6-5. 컴퓨팅 용량 예약"
 published: 2024-08-11T00:44:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

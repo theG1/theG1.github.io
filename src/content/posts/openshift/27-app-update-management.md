@@ -1,5 +1,5 @@
 ---
-title: "7장. 애플리케이션 업데이트 관리"
+title: "[사내 교육용] 7장. 애플리케이션 업데이트 관리"
 published: 2024-08-11T00:50:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

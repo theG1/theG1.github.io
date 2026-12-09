@@ -1,5 +1,5 @@
 ---
-title: "6-9. Application Autoscaling"
+title: "[사내 교육용] 6-9. Application Autoscaling"
 published: 2024-08-11T00:46:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

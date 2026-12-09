@@ -1,5 +1,5 @@
 ---
-title: "YAML 가이드"
+title: "[사내 교육용] YAML 가이드"
 published: 2024-08-11T00:08:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

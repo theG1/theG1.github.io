@@ -1,5 +1,5 @@
 ---
-title: "2장. Kubernetes 및 OpenShift CLI"
+title: "[사내 교육용] 2장. Kubernetes 및 OpenShift CLI"
 published: 2024-08-11T00:10:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

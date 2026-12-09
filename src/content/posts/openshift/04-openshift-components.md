@@ -1,5 +1,5 @@
 ---
-title: "1-3. Red Hat OpenShift Components"
+title: "[사내 교육용] 1-3. Red Hat OpenShift Components"
 published: 2024-08-11T00:03:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

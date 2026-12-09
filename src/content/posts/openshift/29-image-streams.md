@@ -1,5 +1,5 @@
 ---
-title: "7-5. OpenShift 이미지 스트림"
+title: "[사내 교육용] 7-5. OpenShift 이미지 스트림"
 published: 2024-08-11T00:52:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

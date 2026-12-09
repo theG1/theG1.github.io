@@ -1,5 +1,5 @@
 ---
-title: "1장. Introduction to Kubernetes and OpenShift"
+title: "[사내 교육용] 1장. Introduction to Kubernetes and OpenShift"
 published: 2024-08-11T00:02:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

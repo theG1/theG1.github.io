@@ -1,5 +1,5 @@
 ---
-title: "3장. 컨테이너 및 포드 실행"
+title: "[사내 교육용] 3장. 컨테이너 및 포드 실행"
 published: 2024-08-11T00:18:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]
