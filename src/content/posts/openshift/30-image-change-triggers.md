@@ -1,5 +1,5 @@
 ---
-title: "7-7. 이미지 변경 트리거"
+title: "[사내 교육용] 7-7. 이미지 변경 트리거"
 published: 2024-08-11T00:53:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

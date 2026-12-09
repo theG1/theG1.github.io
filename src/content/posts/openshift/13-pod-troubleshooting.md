@@ -1,5 +1,5 @@
 ---
-title: "3-5. Container 및 Pod 문제 해결"
+title: "[사내 교육용] 3-5. Container 및 Pod 문제 해결"
 published: 2024-08-11T00:20:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

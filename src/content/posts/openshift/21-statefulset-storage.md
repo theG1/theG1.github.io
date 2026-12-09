@@ -1,5 +1,5 @@
 ---
-title: "5-7. StatefulSet 스토리지 관리"
+title: "[사내 교육용] 5-7. StatefulSet 스토리지 관리"
 published: 2024-08-11T00:37:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

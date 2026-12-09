@@ -1,5 +1,5 @@
 ---
-title: "4-8. 애플리케이션 확장 및 외부 노출"
+title: "[사내 교육용] 4-8. 애플리케이션 확장 및 외부 노출"
 published: 2024-08-11T00:29:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

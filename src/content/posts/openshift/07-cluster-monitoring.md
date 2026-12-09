@@ -1,5 +1,5 @@
 ---
-title: "1-9. OpenShift 클러스터 모니터링"
+title: "[사내 교육용] 1-9. OpenShift 클러스터 모니터링"
 published: 2024-08-11T00:06:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

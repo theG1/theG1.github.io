@@ -1,5 +1,5 @@
 ---
-title: "6-7. 컴퓨팅 용량 제한"
+title: "[사내 교육용] 6-7. 컴퓨팅 용량 제한"
 published: 2024-08-11T00:45:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

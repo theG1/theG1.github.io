@@ -1,5 +1,5 @@
 ---
-title: "4-5. Kubernetes 포드 및 서비스 네트워크"
+title: "[사내 교육용] 4-5. Kubernetes 포드 및 서비스 네트워크"
 published: 2024-08-11T00:28:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

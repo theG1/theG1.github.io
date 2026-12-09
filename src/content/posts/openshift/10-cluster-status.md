@@ -1,5 +1,5 @@
 ---
-title: "2-5. OpenShift 클러스터 상태 평가"
+title: "[사내 교육용] 2-5. OpenShift 클러스터 상태 평가"
 published: 2024-08-11T00:12:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

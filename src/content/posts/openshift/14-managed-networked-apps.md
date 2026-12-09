@@ -1,5 +1,5 @@
 ---
-title: "4장. 관리형 및 네트워크화된 애플리케이션"
+title: "[사내 교육용] 4장. 관리형 및 네트워크화된 애플리케이션"
 published: 2024-08-11T00:26:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

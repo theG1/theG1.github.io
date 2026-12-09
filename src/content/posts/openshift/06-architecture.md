@@ -1,5 +1,5 @@
 ---
-title: "1-7. Kubernetes 및 OpenShift 아키텍처"
+title: "[사내 교육용] 1-7. Kubernetes 및 OpenShift 아키텍처"
 published: 2024-08-11T00:05:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

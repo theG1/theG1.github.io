@@ -1,5 +1,5 @@
 ---
-title: "5장. 애플리케이션 구성 및 스토리지"
+title: "[사내 교육용] 5장. 애플리케이션 구성 및 스토리지"
 published: 2024-08-11T00:34:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

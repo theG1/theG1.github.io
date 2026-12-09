@@ -1,5 +1,5 @@
 ---
-title: "강의 OT"
+title: "[사내 교육용] 강의 OT"
 published: 2024-08-11T00:07:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]

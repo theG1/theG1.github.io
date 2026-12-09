@@ -1,5 +1,5 @@
 ---
-title: "7-3. 애플리케이션 이미지 및 설정 업데이트"
+title: "[사내 교육용] 7-3. 애플리케이션 이미지 및 설정 업데이트"
 published: 2024-08-11T00:51:00
 description: ""
 tags: ["OpenShift", "DO180", "Kubernetes"]
