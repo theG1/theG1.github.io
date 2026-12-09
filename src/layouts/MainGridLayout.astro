@@ -7,7 +7,7 @@ import type { MarkdownHeading } from "astro";
 import { Icon } from "astro-icon/components";
 import ImageWrapper from "../components/misc/ImageWrapper.astro";
 import TOC from "../components/widget/TOC.astro";
-import { siteConfig } from "../config";
+import { profileConfig, siteConfig } from "../config";
 import {
 	BANNER_HEIGHT,
 	BANNER_HEIGHT_EXTEND,
@@ -57,6 +57,12 @@ const mainPanelTop = siteConfig.banner.enable
                   src={siteConfig.banner.src} position={siteConfig.banner.position}
     >
     </ImageWrapper>
+    <!-- 어떤 사진을 넣어도 흰 제목이 읽히도록 아래쪽을 살짝 어둡게 -->
+    <div class="absolute inset-0 z-[5] pointer-events-none bg-gradient-to-b from-[#0b1a3a]/0 via-[#0b1a3a]/20 to-[#0b1a3a]/55"></div>
+    <div id="banner-hero" class="absolute inset-x-0 z-10 flex flex-col items-center text-center px-6 pointer-events-none" style={`bottom: calc(${MAIN_PANEL_OVERLAPS_BANNER_HEIGHT}rem + 2.5vh)`}>
+        <div class="text-white font-bold text-3xl md:text-5xl tracking-tight drop-shadow-lg">{siteConfig.title}</div>
+        <div class="hero-sub mt-2 text-white/80 text-sm md:text-lg drop-shadow">{profileConfig.bio}</div>
+    </div>
 </div>}
 
 <!-- Main content -->
@@ -68,7 +74,7 @@ const mainPanelTop = siteConfig.banner.enable
         >
             <!-- Banner image credit -->
             {hasBannerCredit && <a href={siteConfig.banner.credit.url} id="banner-credit" target="_blank" rel="noopener" aria-label="Visit image source"
-                                   class:list={["group onload-animation transition-all absolute flex justify-center items-center rounded-full " +
+                                   class:list={["group onload-animation transition-all absolute hidden md:flex justify-center items-center rounded-full " +
                                    "px-3 right-4 -top-[3.25rem] bg-black/60 hover:bg-black/70 h-9", {"hover:pr-9 active:bg-black/80": hasBannerLink}]}
             >
                 <Icon class="text-white/75 text-[1.25rem] mr-1" name="material-symbols:copyright-outline-rounded" ></Icon>
